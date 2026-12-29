@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=250&amp;section=header&amp;text=AVA%20EMMETT&amp;fontSize=64&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Staff%20Backend%20Architect%20%7C%20Distributed%20Systems%20%C2%B7%20AI%20Agents&amp;descSize=18&amp;descAlignY=60&amp;descColor=00D4FF" width="100%" alt="AVA EMMETT"/>
+<img src="./assets/header-ufo.svg" width="100%" alt="AVA EMMETT — UFO Animated Header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=00D4FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Founder+%26+CTO+%40+FlowUp;Staff+Backend+Architect+%7C+Distributed+Systems;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+C%2B%2B23;Production+AI+Agents+%7C+LangChain+%7C+LangGraph+%7C+RAG" alt="Typing animation"/>
