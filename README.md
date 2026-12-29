@@ -8,6 +8,14 @@
 
 <br/><br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prob-Avahh-real/prob-Avahh-real/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prob-Avahh-real/prob-Avahh-real/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/prob-Avahh-real/prob-Avahh-real/output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=prob-Avahh-real&amp;style=for-the-badge&amp;color=0E75B6&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/prob-Avahh-real?style=for-the-badge&amp;color=007ACC&amp;logo=github&amp;label=FOLLOWERS" alt="Followers"/>
 <img src="https://img.shields.io/badge/OPEN%20TO-Remote%20Systems%20%26%20AI%20Advisory-28A745?style=for-the-badge" alt="Open to remote systems and AI advisory"/>
