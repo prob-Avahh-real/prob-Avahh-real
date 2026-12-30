@@ -6,18 +6,18 @@
       <rect x="0" y="0" width="900" height="220" rx="18" ry="18"/>
     </clipPath>
     <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ecfdf5"/>
-      <stop offset="38%" stop-color="#bbf7d0"/>
-      <stop offset="72%" stop-color="#4ade80"/>
-      <stop offset="100%" stop-color="#22c55e"/>
+      <stop offset="0%" stop-color="#e9f9c8"/>
+      <stop offset="38%" stop-color="#c5f07d"/>
+      <stop offset="72%" stop-color="#8dd93c"/>
+      <stop offset="100%" stop-color="#76c826"/>
     </linearGradient>
     <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#86efac"/>
-      <stop offset="100%" stop-color="#4ade80"/>
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#84cc16"/>
     </linearGradient>
     <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#22c55e"/>
-      <stop offset="100%" stop-color="#15803d"/>
+      <stop offset="0%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#4d7c0f"/>
     </linearGradient>
     <radialGradient id="sunGlow" cx="82%" cy="18%" r="28%">
       <stop offset="0%" stop-color="#fefce8" stop-opacity="0.95"/>
@@ -26,8 +26,8 @@
     </radialGradient>
     <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#fefce8" stop-opacity="0.92"/>
-      <stop offset="45%" stop-color="#bbf7d0" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#86efac" stop-opacity="0.08"/>
+      <stop offset="45%" stop-color="#ecfccb" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#d9f99d" stop-opacity="0.08"/>
     </linearGradient>
     <linearGradient id="saucerGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#f8fafc"/>
@@ -44,9 +44,9 @@
       <stop offset="100%" stop-color="#0284c7" stop-opacity="0.55"/>
     </radialGradient>
     <radialGradient id="nameGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#f0fdf4" stop-opacity="0.88"/>
-      <stop offset="70%" stop-color="#dcfce7" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#dcfce7" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f7fee7" stop-opacity="0.90"/>
+      <stop offset="70%" stop-color="#ecfccb" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#ecfccb" stop-opacity="0"/>
     </radialGradient>
     <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.2"/>
@@ -231,7 +231,7 @@
     <g class="cloud" opacity="0.78">
       <ellipse cx="118" cy="46" rx="34" ry="14" fill="#ffffff"/>
       <ellipse cx="146" cy="42" rx="22" ry="12" fill="#ffffff"/>
-      <ellipse cx="96" cy="44" rx="18" ry="10" fill="#f0fdf4"/>
+      <ellipse cx="96" cy="44" rx="18" ry="10" fill="#f7fee7"/>
     </g>
     <g class="cloud c2" opacity="0.62">
       <ellipse cx="790" cy="58" rx="30" ry="12" fill="#ffffff"/>
@@ -250,10 +250,10 @@
 
     <path d="M0 168 C 90 142, 170 186, 270 158 C 370 130, 450 176, 560 150 C 670 124, 760 170, 900 146 L 900 220 L 0 220 Z" fill="url(#hillFar)"/>
     <path d="M0 188 C 120 164, 210 206, 330 180 C 450 154, 540 204, 670 176 C 780 154, 840 192, 900 174 L 900 220 L 0 220 Z" fill="url(#hillNear)"/>
-    <ellipse cx="86" cy="206" rx="18" ry="8" fill="#166534" opacity="0.35"/>
-    <ellipse cx="812" cy="204" rx="22" ry="8" fill="#166534" opacity="0.28"/>
+    <ellipse cx="86" cy="206" rx="18" ry="8" fill="#3f6212" opacity="0.35"/>
+    <ellipse cx="812" cy="204" rx="22" ry="8" fill="#3f6212" opacity="0.28"/>
 
-    <ellipse class="ufo-shadow" cx="450" cy="84" rx="46" ry="8" fill="#14532d" filter="url(#softBlur)"/>
+    <ellipse class="ufo-shadow" cx="450" cy="84" rx="46" ry="8" fill="#3f6212" filter="url(#softBlur)"/>
 
     <g class="beam">
       <polygon points="432,64 468,64 648,168 252,168" fill="url(#beamGrad)"/>
@@ -269,15 +269,15 @@
         <path d="M-22 -2 C -20 -24, 20 -24, 22 -2 Z" fill="url(#domeGrad)" stroke="#e0f2fe" stroke-width="1.2"/>
         <ellipse cx="-8" cy="-12" rx="7" ry="4" fill="#ffffff" opacity="0.7"/>
         <g class="alien">
-          <ellipse cx="0" cy="-6" rx="7.2" ry="8" fill="#4ade80"/>
-          <ellipse cx="-2.6" cy="-7.4" rx="1.7" ry="2.3" fill="#052e16"/>
-          <ellipse cx="2.6" cy="-7.4" rx="1.7" ry="2.3" fill="#052e16"/>
-          <path d="M-2.4 -2.6 Q 0 -0.6 2.4 -2.6" fill="none" stroke="#052e16" stroke-width="1" stroke-linecap="round"/>
-          <path d="M7 -8 Q 14 -14 12 -4" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
+          <ellipse cx="0" cy="-6" rx="7.2" ry="8" fill="#a3e635"/>
+          <ellipse cx="-2.6" cy="-7.4" rx="1.7" ry="2.3" fill="#1a2e05"/>
+          <ellipse cx="2.6" cy="-7.4" rx="1.7" ry="2.3" fill="#1a2e05"/>
+          <path d="M-2.4 -2.6 Q 0 -0.6 2.4 -2.6" fill="none" stroke="#1a2e05" stroke-width="1" stroke-linecap="round"/>
+          <path d="M7 -8 Q 14 -14 12 -4" fill="none" stroke="#a3e635" stroke-width="2.2" stroke-linecap="round"/>
         </g>
         <circle class="light" cx="-40" cy="12" r="3.1" fill="#fb7185"/>
         <circle class="light l2" cx="-26" cy="16" r="3.1" fill="#fbbf24"/>
-        <circle class="light l3" cx="-12" cy="18" r="3.1" fill="#34d399"/>
+        <circle class="light l3" cx="-12" cy="18" r="3.1" fill="#a3e635"/>
         <circle class="light l4" cx="2" cy="18.5" r="3.1" fill="#38bdf8"/>
         <circle class="light l5" cx="16" cy="17.5" r="3.1" fill="#f472b6"/>
         <circle class="light l6" cx="30" cy="15" r="3.1" fill="#fde047"/>
@@ -288,7 +288,7 @@
 
     <ellipse class="name-plate" cx="450" cy="122" rx="210" ry="34" fill="url(#nameGlow)"/>
 
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="#052e16" stroke="#ecfdf5" stroke-width="3.2" paint-order="stroke fill" stroke-linejoin="round">
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="#1a2e05" stroke="#f7fee7" stroke-width="3.2" paint-order="stroke fill" stroke-linejoin="round">
       <g class="letter letter0"><text x="293.9" y="136">A</text></g>
       <g class="letter letter1"><text x="328.2" y="136">V</text></g>
       <g class="letter letter2"><text x="363.5" y="136">A</text></g>
