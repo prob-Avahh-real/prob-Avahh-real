@@ -157,6 +157,6 @@ FlowUp is open to collaboration, design review, and technical advisory on local-
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2c5364,100:0f2027&amp;height=130&amp;section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7ae03b,50:4cbb17,100:2d7a0c&amp;height=130&amp;section=footer" width="100%" alt=""/>
 
 </div>
