@@ -6,18 +6,18 @@
       <rect x="0" y="0" width="900" height="220" rx="18" ry="18"/>
     </clipPath>
     <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#e9f9c8"/>
-      <stop offset="38%" stop-color="#c5f07d"/>
-      <stop offset="72%" stop-color="#8dd93c"/>
-      <stop offset="100%" stop-color="#76c826"/>
+      <stop offset="0%" stop-color="#b4ff5c"/>
+      <stop offset="24%" stop-color="#7CFC00"/>
+      <stop offset="72%" stop-color="#7CFC00"/>
+      <stop offset="100%" stop-color="#74f200"/>
     </linearGradient>
     <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#bef264"/>
-      <stop offset="100%" stop-color="#84cc16"/>
+      <stop offset="0%" stop-color="#62e000"/>
+      <stop offset="100%" stop-color="#4bc400"/>
     </linearGradient>
     <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#65a30d"/>
-      <stop offset="100%" stop-color="#4d7c0f"/>
+      <stop offset="0%" stop-color="#3aaa00"/>
+      <stop offset="100%" stop-color="#247000"/>
     </linearGradient>
     <radialGradient id="sunGlow" cx="82%" cy="18%" r="28%">
       <stop offset="0%" stop-color="#fefce8" stop-opacity="0.95"/>
@@ -25,9 +25,9 @@
       <stop offset="100%" stop-color="#fef9c3" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#fefce8" stop-opacity="0.92"/>
-      <stop offset="45%" stop-color="#ecfccb" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#d9f99d" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#f4ffe8" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#b8ff66" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7CFC00" stop-opacity="0.08"/>
     </linearGradient>
     <linearGradient id="saucerGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#f8fafc"/>
@@ -44,9 +44,9 @@
       <stop offset="100%" stop-color="#0284c7" stop-opacity="0.55"/>
     </radialGradient>
     <radialGradient id="nameGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#f7fee7" stop-opacity="0.90"/>
-      <stop offset="70%" stop-color="#ecfccb" stop-opacity="0.44"/>
-      <stop offset="100%" stop-color="#ecfccb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f2ffe0" stop-opacity="0.90"/>
+      <stop offset="70%" stop-color="#b8ff66" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#b8ff66" stop-opacity="0"/>
     </radialGradient>
     <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.2"/>
@@ -231,7 +231,7 @@
     <g class="cloud" opacity="0.78">
       <ellipse cx="118" cy="46" rx="34" ry="14" fill="#ffffff"/>
       <ellipse cx="146" cy="42" rx="22" ry="12" fill="#ffffff"/>
-      <ellipse cx="96" cy="44" rx="18" ry="10" fill="#f7fee7"/>
+      <ellipse cx="96" cy="44" rx="18" ry="10" fill="#f2ffe0"/>
     </g>
     <g class="cloud c2" opacity="0.62">
       <ellipse cx="790" cy="58" rx="30" ry="12" fill="#ffffff"/>
@@ -250,14 +250,14 @@
 
     <path d="M0 168 C 90 142, 170 186, 270 158 C 370 130, 450 176, 560 150 C 670 124, 760 170, 900 146 L 900 220 L 0 220 Z" fill="url(#hillFar)"/>
     <path d="M0 188 C 120 164, 210 206, 330 180 C 450 154, 540 204, 670 176 C 780 154, 840 192, 900 174 L 900 220 L 0 220 Z" fill="url(#hillNear)"/>
-    <ellipse cx="86" cy="206" rx="18" ry="8" fill="#3f6212" opacity="0.35"/>
-    <ellipse cx="812" cy="204" rx="22" ry="8" fill="#3f6212" opacity="0.28"/>
+    <ellipse cx="86" cy="206" rx="18" ry="8" fill="#1a4d00" opacity="0.35"/>
+    <ellipse cx="812" cy="204" rx="22" ry="8" fill="#1a4d00" opacity="0.28"/>
 
-    <ellipse class="ufo-shadow" cx="450" cy="84" rx="46" ry="8" fill="#3f6212" filter="url(#softBlur)"/>
+    <ellipse class="ufo-shadow" cx="450" cy="84" rx="46" ry="8" fill="#1a4d00" filter="url(#softBlur)"/>
 
     <g class="beam">
       <polygon points="432,64 468,64 648,168 252,168" fill="url(#beamGrad)"/>
-      <polygon class="beam-core" points="440,64 460,64 560,168 340,168" fill="#fefce8" opacity="0.28"/>
+      <polygon class="beam-core" points="440,64 460,64 560,168 340,168" fill="#f4ffe8" opacity="0.28"/>
     </g>
 
     <g transform="translate(450 50)">
@@ -288,7 +288,7 @@
 
     <ellipse class="name-plate" cx="450" cy="122" rx="210" ry="34" fill="url(#nameGlow)"/>
 
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="#1a2e05" stroke="#f7fee7" stroke-width="3.2" paint-order="stroke fill" stroke-linejoin="round">
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="#102400" stroke="#f2ffe0" stroke-width="3.2" paint-order="stroke fill" stroke-linejoin="round">
       <g class="letter letter0"><text x="293.9" y="136">A</text></g>
       <g class="letter letter1"><text x="328.2" y="136">V</text></g>
       <g class="letter letter2"><text x="363.5" y="136">A</text></g>
