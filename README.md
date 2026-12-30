@@ -3,7 +3,7 @@
 <img src="./assets/header-ufo.svg" width="100%" alt="AVA EMMETT — UFO Animated Header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=00D4FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Founder+%26+CTO+%40+FlowUp;Staff+Backend+Architect+%7C+Distributed+Systems;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+C%2B%2B23;Production+AI+Agents+%7C+LangChain+%7C+LangGraph+%7C+RAG" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=00D4FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=FlowUp+%C2%B7+Independent+Systems+%26+AI+Engineering+Studio;Local-First+Security+%C2%B7+Resilient+AI+Pipelines+%C2%B7+Distributed+Systems;Go+%C2%B7+Rust+%C2%B7+Python+%C2%B7+C%2B%2B23+%C2%B7+Production+AI+Agents;Deterministic+Failure+Modes+%C2%B7+Zero-Dependency+Reproducibility" alt="Typing animation"/>
 </a>
 
 <br/><br/>
@@ -22,32 +22,32 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Role-Founder%20%26%20CTO%20%2F%20Staff%20Backend%20Architect-1E90FF?style=flat-square" alt="Role"/>
-<img src="https://img.shields.io/badge/Company-FlowUp-8A2BE2?style=flat-square" alt="Company"/>
-<img src="https://img.shields.io/badge/Core%20Stack-Go%20%C2%B7%20Rust%20%C2%B7%20Python%20%C2%B7%20C%2B%2B23-FF6B35?style=flat-square" alt="Core stack"/>
+<img src="https://img.shields.io/badge/Studio-FlowUp-8A2BE2?style=flat-square" alt="Studio"/>
 <img src="https://img.shields.io/badge/Focus-Distributed%20Systems%20%26%20AI%20Agents-00D4FF?style=flat-square" alt="Focus"/>
+<img src="https://img.shields.io/badge/Core%20Stack-Go%20%C2%B7%20Rust%20%C2%B7%20Python%20%C2%B7%20C%2B%2B23-FF6B35?style=flat-square" alt="Core stack"/>
+<img src="https://img.shields.io/badge/Work-Products%20%26%20Technical%20Advisory-1E90FF?style=flat-square" alt="Work"/>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 🚀 What We Build at FlowUp
 
-Hello, I am **Ava Emmett**. Public GitHub profile: Founder, Innocreator, CTO at **FlowUp**. I work as a Staff Backend Architect on distributed systems, systems reliability, and production AI/LLM engineering.
+**FlowUp** is an independent engineering studio founded by Ava Emmett. We build local-first security and desktop tools, resilient production AI/LLM agent pipelines, and zero-dependency distributed systems and low-level infrastructure.
 
-The work on this page is the public engineering record: six end-to-end systems covering cryptography, resilient AI pipelines, distributed transactions in Java and Go, low-level RPC, and safety-critical desktop tooling.
+The work on this page is FlowUp's public engineering record: six end-to-end systems covering cryptography, resilient AI pipelines, distributed transactions in Java and Go, low-level RPC, and safety-critical desktop tooling.
 
 > **Failure modes should be deterministic, claims should be reproducible, and a green demo is not a substitute for tests under concurrency, sanitizers, and chaos.**
 
 ### 📑 Contents
 
-[About Me](#-about-me) · [Engineering Focus](#-engineering-focus) · [Projects](#-selected-engineering-projects) · [Tech Stack](#-tech-stack-and-capabilities) · [GitHub Activity](#-github-activity) · [Principles](#-engineering-principles) · [Connect](#-lets-connect)
+[What We Build](#-what-we-build-at-flowup) · [Active Tracks](#-active-tracks-at-flowup) · [What We Ship](#-what-we-ship) · [Tech Stack](#-tech-stack-and-capabilities) · [GitHub Activity](#-github-activity) · [How We Build](#-how-flowup-builds) · [Work With FlowUp](#-work-with-flowup)
 
 ---
 
-## 🧭 Engineering Focus
+## 🧭 Active Tracks at FlowUp
 
-Six flagship domains, each backed by a public repository on this profile.
+FlowUp's active engineering tracks: six domains, each backed by a public repository on this profile.
 
 ```mermaid
 flowchart LR
@@ -70,9 +70,9 @@ flowchart LR
 
 ---
 
-## 💻 Selected Engineering Projects
+## 💻 What We Ship
 
-Staff Backend Architect focused on distributed systems, systems reliability, and production AI/LLM engineering. Below are six end-to-end systems spanning cryptography, resilient AI pipelines, distributed transactions, low-level RPC, and safety-critical desktop tooling:
+FlowUp's public engineering record: six end-to-end systems spanning cryptography, resilient AI pipelines, distributed transactions, low-level RPC, and safety-critical desktop tooling:
 
 | Project | Stack | Focus & Verification |
 | :--- | :--- | :--- |
@@ -138,22 +138,22 @@ Staff Backend Architect focused on distributed systems, systems reliability, and
 
 ---
 
-## 📜 Engineering Principles
+## 📜 How FlowUp Builds
 
 1. **Deterministic failure modes.** Timeouts, chaos, and missing dependencies produce named outcomes (`DEGRADED`, `PENDING`, `COMPENSATED`, `degraded=True`), never a silent success.
-2. **Zero-dependency reproducibility.** A reviewer should be able to start the system from the README without Docker, a broker, or a hidden local service.
+2. **Zero-dependency reproducibility.** A reviewer should be able to start a FlowUp system from the README without Docker, a broker, or a hidden local service.
 3. **Safety invariants over convenience.** Protected paths, envelope AAD, and origin isolation stay hardcoded. Configuration cannot turn them off.
-4. **Test under concurrency and sanitizers.** Race detectors, ASan/UBSan/TSan, and adversarial safety tests are part of the claim, not an optional extra.
+4. **Test under concurrency and sanitizers.** Race detectors, ASan/UBSan/TSan, and adversarial safety tests are part of FlowUp's claim, not an optional extra.
 5. **Idempotency before retries.** The same `Idempotency-Key` must replay; a mismatched body must 409. Retries without a key are documented as unsafe.
-6. **Verifiable claims only.** Test counts, E2E assertions, and CI matrices on this page come from the public repositories. If it is not in the repo, it is not on this profile.
+6. **Verifiable claims only.** Test counts, E2E assertions, and CI matrices on this page come from FlowUp's public repositories. If it is not in the repo, it is not on this page.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Work With FlowUp
 
 GitHub: [github.com/prob-Avahh-real](https://github.com/prob-Avahh-real)
 
-Open a GitHub Issue on the relevant repository for design review, reproduction steps, or collaboration on distributed systems and production AI agents. Discussions are welcome on the project issue trackers.
+FlowUp is open to collaboration, design review, and technical advisory on local-first security, distributed systems, and production AI agents. Open a GitHub Issue on the relevant repository with reproduction steps or a design question. Discussions are welcome on the project issue trackers.
 
 <div align="center">
 
